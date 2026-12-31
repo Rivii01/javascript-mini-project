@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f0;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.counter {
+  background: white;
+  padding: 40px;
+  max-width: 300px;
+  margin: auto;
+  border-radius: 15px;
+}
+
+#count {
+  font-size: 50px;
+  margin: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #254b36;
+  color: white;
+}
